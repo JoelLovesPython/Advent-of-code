@@ -17,8 +17,8 @@ x = 1
 for v, i in Nums.items():
     if i >= 6:
         x = x*v
-        #print(v, i)
-#print(x)
+        print(v, i)
+print(x)
 
 "Part two"
 x = 1
