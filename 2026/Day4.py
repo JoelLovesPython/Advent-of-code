@@ -3,7 +3,6 @@ from pathlib import Path
 file_path = Path(__file__).parent / "Day4_input.txt"
 with open(file_path, "r") as file:
     BarCodes = [str(code.strip()) for code in file]
-
 # test: Answer = 16
 '''BarCodes = [
 'rgbrgbrgbr', # 3
